@@ -1,0 +1,6 @@
+manufacture/*
+VolyaEth-backups/*
+parts/*.bak
+fp-info-cache
+*.lck
+

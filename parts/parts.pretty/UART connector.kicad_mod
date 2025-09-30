@@ -1,0 +1,177 @@
+(footprint "UART connector"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2.54 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "2eb302e9-ab04-4f09-aa29-8fef5ced2228")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "UART connector"
+		(at 0 -4.04 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "53a81a2f-dada-44cf-b93c-1c11d1920fca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8659201a-e2e0-4082-8a38-814264d7c8fd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f8690276-1628-458b-9d7d-6c6e3b73c857")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -5.08 -1.27)
+		(end 5.08 1.27)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "b7a43c68-2005-42ae-9e7a-0a3ed31692ea")
+	)
+	(fp_text user "VCC"
+		(at -0.635 1.524 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4344f1d5-e3ff-407d-8bff-ca8bdd6c5b65")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify right bottom)
+		)
+	)
+	(fp_text user "TX"
+		(at 4.445 1.524 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "c7352427-bcd8-420a-9e41-a4431735abe9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify right bottom)
+		)
+	)
+	(fp_text user "GND"
+		(at -3.175 1.524 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ce2e97b7-834d-4d81-97b8-74ad8b015244")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify right bottom)
+		)
+	)
+	(fp_text user "RX"
+		(at 1.905 1.524 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f58dfe7c-eaa2-41c2-af7d-7128d688c034")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify right bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -2.54 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "19df84da-1e03-4c18-9bff-a264f16fd0ce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at -3.81 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15625)
+		(uuid "8349f046-0dfc-43ee-a938-8cd7cb794f1c")
+	)
+	(pad "2" thru_hole circle
+		(at -1.27 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6224fe2d-906e-44a4-9e2e-5b1bd75c16f6")
+	)
+	(pad "3" thru_hole circle
+		(at 1.27 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9a0dd059-c817-4c2c-be94-18cec95e68c2")
+	)
+	(pad "4" thru_hole circle
+		(at 3.81 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c51379a8-3d4d-4011-bb3e-ddf5a5c8a6fb")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/parts/models/TSW-104-24-G-S.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
